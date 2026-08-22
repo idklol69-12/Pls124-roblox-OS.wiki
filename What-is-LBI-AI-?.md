@@ -1,0 +1,1 @@
+Hi there so LBI AI is not AI ! the full form of LBI is Lol bro intelligence and here's how to use it You could generate images and it can calculate stuff and it can remember your name and if you 69 it will say 69!!😂😂 and if you say Lol poly it will say Why are you saying Lol poly and etc
