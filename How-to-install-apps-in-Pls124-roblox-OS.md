@@ -1,0 +1,1 @@
+Hi there , Here's how to install a apps in **Pls124 roblox OS** First Log in or make a account then go the **App store** then download **calculator** or **web browser** , Now you know how to install apps in **Pls124 roblox OS**!!
